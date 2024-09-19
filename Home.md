@@ -202,8 +202,8 @@ Money Analyzer is a cross-platform desktop application designed to help individu
 
 ### **6.1 Programming Languages and Frameworks**
 
-- **Primary Language:** Python 3.x
-- **GUI Framework:** PyQt5/PyQt6 or PySide6 for cross-platform GUI development.
+- **Primary Language:** Python 3.11.7 and later
+- **GUI Framework:** PyQt6 or PySide6 for cross-platform GUI development.
 - **Data Visualization Libraries:** Matplotlib, Plotly, or Bokeh.
 - **Database:** SQLite using SQLAlchemy ORM.
 - **AI/ML Libraries:** NumPy, Pandas, scikit-learn for data analysis and machine learning.
