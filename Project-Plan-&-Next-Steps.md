@@ -160,6 +160,7 @@
   - Learn from AI-generated code to improve your programming skills.
 - **Stay Informed:**
   - Keep up-to-date with the latest in Python development and AI tools.
+- [Issue #30](https://github.com/Tyronenn/money-analyzer/issues/30)
 
 ---
 
