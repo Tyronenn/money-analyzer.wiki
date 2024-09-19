@@ -387,11 +387,3 @@ Money Analyzer is a cross-platform desktop application designed to help individu
 - **API (Application Programming Interface):** A set of functions and protocols for building and integrating application software.
 
 ---
-
-**Note:** This project scope and requirements document serves as a blueprint for the development process. With AI handling most of the coding, providing detailed and precise requirements ensures that the AI-generated code aligns with the intended functionality and design of the application. Regular reviews and validations should be performed to maintain code quality and project alignment.
-
----
-
-By thoroughly defining your project's scope and requirements as shown above, you create a solid foundation for development. This detailed specification will guide the AI in generating code that meets your expectations and helps ensure the final product is robust, user-friendly, and feature-rich.
-
-If you need further assistance in elaborating any section or have questions about specific features, feel free to ask!
